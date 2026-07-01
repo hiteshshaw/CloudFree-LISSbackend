@@ -1,0 +1,16 @@
+backend/data/
+backend/uploads/
+backend/outputs/
+backend/checkpoints/
+backend/R2F*/
+backend/*.log
+backend/app/**/*.pyc
+backend/app/**/__pycache__/
+backend/app/*.bak_codex
+__pycache__/
+*.pyc
+.env
+.env.*
+frontend/
+demo-screenshots/
+package-lock.json
